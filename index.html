@@ -132,7 +132,7 @@ footer{color:var(--mut);font:400 .75rem var(--mono);letter-spacing:.08em;text-al
       <strong>Não encontrou o número de série ou o código da etiqueta é diferente?</strong>
       <span>Se a sua TV não tiver o número de série, estiver fora desse padrão ou não aparecer na consulta, acione o suporte técnico.</span>
     </div>
-    <a class="btn" href="https://belmicro.com.br" target="_blank" rel="noopener">Entrar em contato com o SAC</a>
+    <a class="btn" href="https://wa.me/553121044802" target="_blank" rel="noopener">Falar com o SAC no WhatsApp</a>
   </div>
 </section>
 
@@ -170,7 +170,7 @@ async function getSerIdx(){
   })();
   return serReady;
 }
-const SAC_URL='https://belmicro.com.br';
+const SAC_URL='https://wa.me/553121044802';
 const $=id=>document.getElementById(id),out=$('out'),inp=$('serie');
 function sacCard(title,desc){
   const wrap=document.createElement('div');wrap.className='sac-box';
@@ -178,7 +178,7 @@ function sacCard(title,desc){
   const st=document.createElement('strong');st.textContent=title;
   const sp=document.createElement('span');sp.textContent=desc;
   info.append(st,sp);
-  const a=document.createElement('a');a.className='btn';a.textContent='Entrar em contato com o SAC';a.href=SAC_URL;a.target='_blank';a.rel='noopener';
+  const a=document.createElement('a');a.className='btn';a.textContent='Falar com o SAC no WhatsApp';a.href=SAC_URL;a.target='_blank';a.rel='noopener';
   wrap.append(info,a);
   return wrap;
 }
